@@ -1,0 +1,8 @@
+{
+  "TOKEN": "",
+  "MAX_PLAYLIST_SIZE": 50,
+  "PRUNING": false,
+  "LOCALE": "en",
+  "STAY_TIME": 0
+  "DEFAULT_VOLUME": 100
+}
